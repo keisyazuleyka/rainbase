@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" fill="none">
+    <rect width="240" height="180" fill="#E9EFE9"/>
+    <path d="M28 146c22-16 56-22 92-20 36 2 68 8 92 20H28Z" fill="#DCE5DC"/>
+    <!-- Roll-top Dry Bag -->
+    <path d="M72 56h48l6 74c0 8-12 12-30 12s-30-4-30-12l6-74Z" fill="#75836C"/>
+    <rect x="68" y="44" width="56" height="14" rx="5" fill="#253D32"/>
+    <path d="M70 51h52" stroke="#E9EFE9" stroke-width="2" stroke-linecap="round"/>
+    <!-- Carabiner -->
+    <path d="M148 48c0-10 22-10 22 0v26c0 10-22 10-22 0V48Z" stroke="#253D32" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M170 54l-4 14" stroke="#75836C" stroke-width="3" stroke-linecap="round"/>
+    <!-- Coiled paracord rope -->
+    <ellipse cx="158" cy="122" rx="26" ry="14" fill="none" stroke="#253D32" stroke-width="4"/>
+    <ellipse cx="158" cy="122" rx="18" ry="9" fill="none" stroke="#75836C" stroke-width="3"/>
+    <path d="M180 126c8 4 12 10 8 16" stroke="#253D32" stroke-width="3" stroke-linecap="round"/>
+</svg>

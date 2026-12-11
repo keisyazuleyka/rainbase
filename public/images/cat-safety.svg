@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" fill="none">
+    <rect width="240" height="180" fill="#E9EFE9"/>
+    <path d="M30 144c24-16 58-22 90-20 32 2 66 8 90 20H30Z" fill="#DCE5DC"/>
+    <!-- Pair of trekking poles angled -->
+    <path d="M62 34l38 112M82 34l38 112" stroke="#253D32" stroke-width="4" stroke-linecap="round"/>
+    <!-- Ergonomic grips & wrist straps -->
+    <rect x="57" y="30" width="9" height="22" rx="4" transform="rotate(-18 57 30)" fill="#252B27"/>
+    <rect x="77" y="30" width="9" height="22" rx="4" transform="rotate(-18 77 30)" fill="#252B27"/>
+    <path d="M56 38c-8 4-8 14 2 16M76 38c-8 4-8 14 2 16" stroke="#75836C" stroke-width="2" stroke-linecap="round"/>
+    <!-- Mud baskets -->
+    <ellipse cx="97" cy="136" rx="7" ry="2.5" transform="rotate(-18 97 136)" fill="#75836C"/>
+    <ellipse cx="117" cy="136" rx="7" ry="2.5" transform="rotate(-18 117 136)" fill="#75836C"/>
+    <!-- Compact First-Aid Pouch -->
+    <rect x="128" y="88" width="54" height="44" rx="10" fill="#253D32"/>
+    <path d="M145 88v-4c0-4 20-4 20 0v4" stroke="#75836C" stroke-width="3" stroke-linecap="round"/>
+    <path d="M155 101v18M146 110h18" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+    <!-- Compass / whistle accent -->
+    <circle cx="176" cy="64" r="14" fill="#FFFFFF" stroke="#253D32" stroke-width="2.5"/>
+    <path d="M176 55l4 9-4 9-4-9 4-9Z" fill="#75836C"/>
+</svg>

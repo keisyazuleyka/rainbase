@@ -1,0 +1,40 @@
+<?php
+
+return [
+    'defaults' => [
+        'business_name' => 'Rainbase Outdoor',
+        'business_phone' => '0812-0000-0000',
+        'business_email' => 'halo@rainbaseoutdoor.id',
+        'whatsapp_number' => '6281200000000',
+        'address' => 'Jl. Contoh Raya No. 1, Bogor Tengah, Kota Bogor, Jawa Barat',
+        'address_is_temporary' => '1',
+        'map_lat' => '-6.5971',
+        'map_lng' => '106.8060',
+        'operating_hours' => "Senin – Jumat: 08.00 – 20.00\nSabtu – Minggu: 07.00 – 21.00",
+        'open_hour' => '7',
+        'close_hour' => '21',
+        'service_coverage' => 'Bogor dan Jabodetabek (Jakarta, Bogor, Depok, Tangerang, Bekasi)',
+        'late_fee_per_hour' => '10000',
+        'payment_deadline_minutes' => '120',
+        'deadline_qris_minutes' => '15',
+        'deadline_debit_minutes' => '15',
+        'deadline_va_minutes' => '60',
+        'deadline_bank_transfer_minutes' => '30',
+        'deadline_cash_minutes' => '120',
+        'delivery_fee' => '50000',
+        'delivery_enabled' => '1',
+        'delivery_max_km' => '30',
+        'dp_percent' => '50',
+        'rental_policies' => "Penyewa wajib membawa KTP/identitas asli saat pengambilan.\nDeposit dikembalikan setelah peralatan diperiksa dan semua kewajiban lunas.\nKeterlambatan pengembalian dikenakan denda Rp10.000 per jam (pembulatan ke atas).\nKerusakan atau kehilangan peralatan menjadi tanggung jawab penyewa.\nPembatalan setelah pembayaran: DP tidak dapat dikembalikan, kecuali dibatalkan minimal 24 jam sebelum pengambilan.",
+        'bank_info' => "Bank BCA 000-000-0000 a.n. Rainbase Outdoor (contoh)",
+        'qris_info' => 'Scan QRIS Rainbase Outdoor pada halaman pembayaran.',
+    ],
+    'payment_gateway' => [
+        'server_key' => env('PAYMENT_SERVER_KEY', 'sandbox-server-key'),
+        'simulator' => env('PAYMENT_SIMULATOR', true),
+    ],
+    'google_maps' => [
+        'api_key' => env('GOOGLE_MAPS_API_KEY'),
+    ],
+    'jabodetabek' => ['Jakarta', 'Bogor', 'Depok', 'Tangerang', 'Bekasi'],
+];

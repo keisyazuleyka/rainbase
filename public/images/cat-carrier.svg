@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" fill="none">
+    <rect width="240" height="180" fill="#E9EFE9"/>
+    <path d="M36 146c18-16 42-22 84-20 42 2 68 6 84 20H36Z" fill="#DCE5DC"/>
+    <!-- Shoulder straps behind -->
+    <path d="M88 52c-16 12-20 34-12 52M152 52c16 12 20 34 12 52" stroke="#75836C" stroke-width="6" stroke-linecap="round"/>
+    <!-- Main trekking pack silhouette -->
+    <path d="M80 54c0-10 18-16 40-16s40 6 40 16l6 62c1 10-8 18-22 20H96c-14-2-23-10-22-20l6-62Z" fill="#253D32"/>
+    <!-- Top lid flap -->
+    <path d="M77 56c0-11 19-18 43-18s43 7 43 18c-14 6-28 8-43 8s-29-2-43-8Z" fill="#75836C"/>
+    <!-- Front pocket & daisy chain -->
+    <path d="M93 84c0-5 12-7 27-7s27 2 27 7l3 28c0 5-12 8-30 8s-30-3-30-8l3-28Z" fill="#A5B29E" opacity=".88"/>
+    <path d="M101 64v18M139 64v18" stroke="#E9EFE9" stroke-width="2.4" stroke-linecap="round"/>
+    <rect x="98" y="74" width="6" height="5" rx="1.5" fill="#252B27"/>
+    <rect x="136" y="74" width="6" height="5" rx="1.5" fill="#252B27"/>
+    <!-- Rolled sleeping mat strapped at bottom -->
+    <rect x="82" y="128" width="76" height="18" rx="9" fill="#75836C" stroke="#252B27" stroke-width="1.8"/>
+    <path d="M100 126v22M140 126v22" stroke="#252B27" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- Side bottle mesh -->
+    <path d="M73 102c-5 2-7 14-3 22h8l-5-22Z" fill="#75836C"/>
+</svg>

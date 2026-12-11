@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" fill="none">
+    <rect width="240" height="180" fill="#E9EFE9"/>
+    <path d="M32 146c22-14 54-20 88-18 34 2 66 8 88 18H32Z" fill="#DCE5DC"/>
+    <!-- Steam wisps -->
+    <path d="M98 44c-4-7 4-13 0-20M116 40c-4-7 4-13 0-20" stroke="#75836C" stroke-width="2.2" stroke-linecap="round" opacity=".65"/>
+    <!-- Anodized camping pot -->
+    <path d="M74 58h66l-4 34c-1 6-8 10-29 10s-28-4-29-10l-4-34Z" fill="#75836C"/>
+    <ellipse cx="107" cy="58" rx="33" ry="6" fill="#A5B29E" stroke="#253D32" stroke-width="1.8"/>
+    <path d="M140 68h14c4 0 6 4 4 8l-4 6" stroke="#252B27" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Portable stove burner & supports -->
+    <path d="M84 102h46M92 102l-8 14M122 102l8 14M107 102v14" stroke="#252B27" stroke-width="2.6" stroke-linecap="round"/>
+    <rect x="92" y="114" width="30" height="8" rx="3" fill="#253D32"/>
+    <!-- Gas canister -->
+    <path d="M84 124c0-4 10-6 23-6s23 2 23 6v18c0 3-10 5-23 5s-23-2-23-5v-18Z" fill="#253D32"/>
+    <path d="M88 132c12 2 26 2 38 0" stroke="#A5B29E" stroke-width="2" stroke-linecap="round"/>
+    <!-- Camp enamel mug on right -->
+    <path d="M158 118h28l-2 22c0 3-5 5-12 5s-12-2-12-5l-2-22Z" fill="#FFFFFF" stroke="#253D32" stroke-width="2.2"/>
+    <path d="M186 123h6c3 0 5 3 5 6s-2 6-5 6h-6" stroke="#253D32" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

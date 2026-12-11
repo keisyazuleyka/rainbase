@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" fill="none">
+    <rect width="240" height="180" fill="#E9EFE9"/>
+    <path d="M26 144c24-18 58-24 96-22 38 2 70 8 92 22H26Z" fill="#DCE5DC"/>
+    <!-- Rolled inflatable sleeping mat beside -->
+    <path d="M150 56c10-6 26-4 32 4l12 24c4 8-2 16-12 20l-24-8-8-40Z" fill="#75836C"/>
+    <ellipse cx="184" cy="86" rx="9" ry="12" transform="rotate(-24 184 86)" fill="#E9EFE9" stroke="#253D32" stroke-width="2"/>
+    <!-- Soft mummy sleeping bag -->
+    <path d="M40 112c-4-20 12-38 36-42l82-8c20-2 36 10 38 26 2 18-12 34-34 38l-80 10c-22 3-38-6-42-24Z" fill="#253D32"/>
+    <!-- Contoured hood opening -->
+    <path d="M44 106c-2-14 8-28 24-30 12-2 22 6 24 18 2 14-8 26-22 28-14 2-24-4-26-16Z" fill="#75836C"/>
+    <path d="M52 104c-1-9 5-18 15-19 8-1 14 4 15 12 1 9-5 16-14 17-9 1-15-2-16-10Z" fill="#E9EFE9"/>
+    <!-- Organic baffle quilting curves -->
+    <path d="M104 72c4 14 6 32 2 50M130 68c4 14 6 32 2 50M156 66c4 13 5 30 2 46" stroke="#A5B29E" stroke-width="2.2" stroke-linecap="round" opacity=".65"/>
+    <!-- Zipper line -->
+    <path d="M88 86c28-3 56-4 82-2" stroke="#FFFFFF" stroke-width="1.8" stroke-dasharray="4 4" stroke-linecap="round" opacity=".6"/>
+</svg>

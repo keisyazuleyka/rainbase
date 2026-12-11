@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 56" fill="none">
+    <path d="M24 6c0 0-3.4 4-3.4 6.2a3.4 3.4 0 0 0 6.8 0C27.4 10 24 6 24 6Z" fill="#75836C"/>
+    <path d="M7.5 36C11.2 26 17 20.5 24 20.5S36.8 26 40.5 36" stroke="#253D32" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M15 36c2.2-5.4 5.2-8.5 9-8.5s6.8 3.1 9 8.5H15Z" fill="#75836C"/>
+    <path d="M5.5 40c5.8-1.8 12-2.6 18.5-2.6S36.7 38.2 42.5 40" stroke="#253D32" stroke-opacity=".28" stroke-width="2" stroke-linecap="round"/>
+    <text x="54" y="29" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="20" font-weight="800" letter-spacing="-0.4" fill="#253D32">Rainbase</text>
+    <text x="55" y="42" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="10" font-weight="700" letter-spacing="3" fill="#75836C">OUTDOOR</text>
+</svg>

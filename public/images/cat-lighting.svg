@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" fill="none">
+    <rect width="240" height="180" fill="#E9EFE9"/>
+    <!-- Warm soft glow halo -->
+    <circle cx="120" cy="90" r="56" fill="#FFFFFF" opacity=".65"/>
+    <circle cx="120" cy="90" r="38" fill="#DCE5DC" opacity=".5"/>
+    <!-- Top wire bail handle -->
+    <path d="M98 52c0-18 44-18 44 0" stroke="#253D32" stroke-width="3" stroke-linecap="round"/>
+    <!-- Lantern hood -->
+    <path d="M90 54c8-8 52-8 60 0l6 10H84l6-10Z" fill="#253D32"/>
+    <!-- Glass globe + protective cage -->
+    <path d="M88 64h64l-5 52H93l-5-52Z" fill="#FFFFFF" stroke="#253D32" stroke-width="2.4"/>
+    <path d="M104 64v52M136 64v52" stroke="#75836C" stroke-width="2" opacity=".7"/>
+    <!-- Warm glowing filament core -->
+    <rect x="112" y="75" width="16" height="30" rx="8" fill="#75836C"/>
+    <rect x="116" y="81" width="8" height="18" rx="4" fill="#E9EFE9"/>
+    <!-- Lantern base + dimmer knob -->
+    <path d="M84 116h72l4 20c0 4-18 7-40 7s-40-3-40-7l4-20Z" fill="#253D32"/>
+    <circle cx="120" cy="128" r="4" fill="#A5B29E"/>
+    <!-- Light rays -->
+    <path d="M56 84l14 4M54 100l14-2M184 84l-14 4M186 100l-14-2" stroke="#75836C" stroke-width="2.2" stroke-linecap="round" opacity=".7"/>
+</svg>

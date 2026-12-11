@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" fill="none">
+    <rect width="240" height="180" fill="#E9EFE9"/>
+    <!-- Organic mist & pine silhouette -->
+    <path d="M22 142c16-24 44-34 74-28 24 5 46-12 72-8 22 3 38 14 50 36H22Z" fill="#DCE5DC"/>
+    <path d="M52 108c4-12 12-22 16-22s10 10 14 22H52Z" fill="#75836C" opacity=".32"/>
+    <path d="M174 114c3-10 9-18 13-18s8 8 11 18h-24Z" fill="#75836C" opacity=".28"/>
+    <!-- Dome tent body -->
+    <path d="M44 136c10-42 36-74 76-74s66 32 76 74c-25 5-50 7-76 7s-51-2-76-7Z" fill="#253D32"/>
+    <!-- Flysheet seam & curve -->
+    <path d="M55 138c14-38 36-68 65-76 29 8 51 38 65 76" stroke="#A5B29E" stroke-width="2.2" stroke-linecap="round"/>
+    <!-- Open vestibule flap -->
+    <path d="M96 142c4-24 13-42 24-50 11 8 20 26 24 50-16 2-32 2-48 0Z" fill="#75836C"/>
+    <path d="M108 142c3-16 7-29 12-35 5 6 9 19 12 35h-24Z" fill="#E9EFE9"/>
+    <!-- Rolled door tie & guyline stakes -->
+    <path d="M44 136l-16 10M196 136l16 10" stroke="#252B27" stroke-width="2" stroke-linecap="round" opacity=".55"/>
+    <path d="M26 144l4 6M214 144l-4 6" stroke="#253D32" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M32 146c36-3 70-4 88-4s52 1 88 4" stroke="#252B27" stroke-width="1.8" stroke-linecap="round" opacity=".25"/>
+</svg>

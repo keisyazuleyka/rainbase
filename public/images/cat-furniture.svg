@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" fill="none">
+    <rect width="240" height="180" fill="#E9EFE9"/>
+    <path d="M36 146c20-12 52-18 84-16 32 2 64 6 84 16H36Z" fill="#DCE5DC"/>
+    <!-- Backrest sling fabric -->
+    <path d="M74 44c22-4 54-4 76 0l6 48c-26 6-56 6-82 0l0-48Z" fill="#253D32"/>
+    <!-- Back frame poles -->
+    <path d="M72 42l2 56M150 42l-2 56" stroke="#252B27" stroke-width="3.2" stroke-linecap="round"/>
+    <!-- Seat sling -->
+    <path d="M74 92c26 4 56 4 82 0l14 18c-30 8-70 8-102 0l6-18Z" fill="#75836C"/>
+    <!-- Armrests + cup holder -->
+    <path d="M64 78c10-2 22-2 30 4M158 78c-10-2-22-2-30 4" stroke="#253D32" stroke-width="5" stroke-linecap="round"/>
+    <ellipse cx="170" cy="84" rx="8" ry="4" fill="#252B27"/>
+    <!-- Crossed tubular legs -->
+    <path d="M74 108l-14 38M156 108l14 38M82 110l76 36M148 110l-76 36" stroke="#252B27" stroke-width="3" stroke-linecap="round"/>
+</svg>
