@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Rainbase Outdoor - Outdoor Equipment Rental Management System">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A2D24"/>
+      <stop offset="55%" stop-color="#253D32"/>
+      <stop offset="100%" stop-color="#2E4A3D"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#75836C" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#253D32" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E9EFE9" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#glow)"/>
+
+  <!-- Subtle topographic ridge lines on right -->
+  <path d="M 720 320 Q 860 220 980 250 T 1200 185 L 1200 320 Z" fill="#75836C" fill-opacity="0.14"/>
+  <path d="M 820 320 Q 950 250 1070 275 T 1200 235 L 1200 320 Z" fill="#E9EFE9" fill-opacity="0.08"/>
+
+  <!-- Rainbase Outdoor authentic canopy emblem -->
+  <g transform="translate(88, 92) scale(2.6)">
+    <path d="M22 3.5c0 0-3.4 4-3.4 6.2a3.4 3.4 0 0 0 6.8 0c0-2.2-3.4-6.2-3.4-6.2Z" fill="#A5B29E"/>
+    <path d="M5.5 29.5C9.2 19.5 15 14 22 14s12.8 5.5 16.5 15.5" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M13 29.5c2.2-5.4 5.2-8.5 9-8.5s6.8 3.1 9 8.5H13Z" fill="#A5B29E" opacity="0.55"/>
+    <path d="M3.5 33.5c5.8-1.8 12-2.6 18.5-2.6s12.7.8 18.5 2.6" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Brand Typography -->
+  <text x="242" y="138" fill="#FFFFFF" font-family="Plus Jakarta Sans, Inter, Segoe UI, sans-serif" font-size="54" font-weight="800" letter-spacing="-1.2">Rainbase Outdoor</text>
+  <text x="244" y="176" fill="#E9EFE9" font-family="Plus Jakarta Sans, Inter, Segoe UI, sans-serif" font-size="20" font-weight="500" opacity="0.92">Outdoor &amp; Camping Equipment Rental Management System</text>
+
+  <!-- Feature Pills -->
+  <g transform="translate(244, 206)" font-family="Plus Jakarta Sans, Inter, Segoe UI, sans-serif" font-size="13" font-weight="600">
+    <rect x="0" y="0" width="142" height="32" rx="16" fill="#E9EFE9" fill-opacity="0.14" stroke="#E9EFE9" stroke-opacity="0.25"/>
+    <text x="71" y="20" fill="#E9EFE9" text-anchor="middle">Customer Storefront</text>
+
+    <rect x="154" y="0" width="142" height="32" rx="16" fill="#E9EFE9" fill-opacity="0.14" stroke="#E9EFE9" stroke-opacity="0.25"/>
+    <text x="225" y="20" fill="#E9EFE9" text-anchor="middle">Staff Operations</text>
+
+    <rect x="308" y="0" width="146" height="32" rx="16" fill="#E9EFE9" fill-opacity="0.14" stroke="#E9EFE9" stroke-opacity="0.25"/>
+    <text x="381" y="20" fill="#E9EFE9" text-anchor="middle">Admin Analytics</text>
+
+    <rect x="466" y="0" width="160" height="32" rx="16" fill="#75836C" fill-opacity="0.35" stroke="#A5B29E" stroke-opacity="0.4"/>
+    <text x="546" y="20" fill="#FFFFFF" text-anchor="middle">Bogor &amp; Jabodetabek</text>
+  </g>
+</svg>
